@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#F3F4F6">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registro exitoso"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:textColor="#10B981"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvResumen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="19sp"
+        android:textColor="#1F2937"
+        android:lineSpacingExtra="8dp"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnNuevaTarea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar nueva tarea"
+        android:textSize="16sp"
+        android:backgroundTint="#6366F1"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnSalirFinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salir de la app"
+        android:backgroundTint="#EF4444"
+        android:textSize="16sp"/>
+
+</LinearLayout>
